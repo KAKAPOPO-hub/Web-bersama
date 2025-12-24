@@ -1,0 +1,27 @@
+// konsep awal
+// 1.register dan login
+// 2.dapat melihat tampilan awal dan produk namun belum bisa beli jika tidak memeliki akun
+// 3.setelah login dapat membeli produk
+// 4.dapat melihat riwayat pembelian
+// 5.dapat mengedit profil
+// 6.dapat menambah produk (admin)
+// 7.dapat menghapus produk (admin)
+// 8.Update stock produk (admin)
+// 9.Melihat produk (admin)
+// 10.Melihat chart produk (admin)
+
+//Fitur utama
+// 1. Autentikasi Pengguna (Register dan Login)
+// 2. Tampilan Produk
+// 3. Pembelian Produk
+// 4. Keranjang
+// 5. Riwayat Pembelian
+// 6. Manajemen Produk (Admin)
+// 7. pencarian produk
+// 8. Filter produk berdasarkan kategori atau harga
+// 9. Sistem Ulasan dan Rating Produk
+// 10. Notifikasi Email untuk Konfirmasi Pembelian dan Promosi
+// 11. Dashboard admin
+// 12. pengelolaan stock secara real-time
+// 13. pembatasan produk jika stock habis
+// 15. integrasi dengan metode pembayaran populer (misalnya, PayPal, Stripe, dll.)
